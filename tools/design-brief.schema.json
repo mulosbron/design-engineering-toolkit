@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "design-engineering-toolkit/design-brief.schema.json",
+  "title": "Design brief (Mode A intake)",
+  "description": "Locked answers collected before any agent produces visual direction, components, scenes or media. Fields left unknown must be listed in open_questions; Mode A does not build while blocking questions remain.",
+  "type": "object",
+  "required": ["project", "surface", "audience", "goal", "constraints", "direction", "open_questions"],
+  "properties": {
+    "project": {
+      "type": "object",
+      "required": ["name", "kind"],
+      "properties": {
+        "name": { "type": "string" },
+        "kind": {
+          "type": "string",
+          "enum": ["marketing-site", "landing-page", "web-app", "dashboard", "mobile-app", "desktop-app", "game-ui", "3d-experience", "design-system", "media-asset-set", "presentation", "other"]
+        },
+        "existing_assets": { "type": "array", "items": { "type": "string" }, "description": "DESIGN.md, brand guide, Figma file, repo path, screenshots" }
+      }
+    },
+    "surface": {
+      "type": "object",
+      "properties": {
+        "platforms": { "type": "array", "items": { "type": "string", "enum": ["web-desktop", "web-mobile", "ios", "ipados", "macos", "watchos", "visionos", "tvos", "android", "game-pc", "game-console", "game-mobile"] } },
+        "stack": { "type": "string", "description": "e.g. Next.js + Tailwind 4 + shadcn, Expo + NativeWind, three r17x + R3F" },
+        "input_modes": { "type": "array", "items": { "type": "string", "enum": ["touch", "mouse", "keyboard", "gamepad", "pencil", "voice", "gaze"] } }
+      }
+    },
+    "audience": {
+      "type": "object",
+      "required": ["primary"],
+      "properties": {
+        "primary": { "type": "string" },
+        "context_of_use": { "type": "string", "description": "Where, when and in what state of mind people use it" },
+        "accessibility_needs": { "type": "array", "items": { "type": "string" } },
+        "locales": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "goal": {
+      "type": "object",
+      "required": ["primary_action"],
+      "properties": {
+        "primary_action": { "type": "string", "description": "The one thing a visitor or user must be able to do" },
+        "success_metric": { "type": "string" },
+        "emotional_target": { "type": "string", "description": "How it should feel, in 3-5 words" }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "properties": {
+        "brand_locked": { "type": "boolean", "description": "true when existing tokens/brand must not change" },
+        "performance_budget": { "type": "string", "description": "e.g. LCP < 2.5s on mid-range Android; 60fps on integrated GPU" },
+        "accessibility_level": { "type": "string", "enum": ["WCAG 2.2 A", "WCAG 2.2 AA", "WCAG 2.2 AAA"], "default": "WCAG 2.2 AA" },
+        "deadline": { "type": "string" },
+        "licensing": { "type": "string", "description": "Font, image, model and generated-asset licensing limits" },
+        "paid_services_allowed": { "type": "boolean", "description": "Whether paid image/video APIs may be called" }
+      }
+    },
+    "direction": {
+      "type": "object",
+      "properties": {
+        "aesthetic": { "type": "string" },
+        "references": { "type": "array", "items": { "type": "string" } },
+        "anti_goals": { "type": "array", "items": { "type": "string" } },
+        "theme_preset": { "type": "string", "description": "Optional id from tools/themes.json" },
+        "motion_level": { "type": "string", "enum": ["none", "subtle", "expressive", "cinematic"] },
+        "three_d": { "type": "boolean" }
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["question", "blocking"],
+        "properties": {
+          "question": { "type": "string" },
+          "owner_agent": { "type": "string" },
+          "blocking": { "type": "boolean" },
+          "assumption_if_unanswered": { "type": "string" }
+        }
+      }
+    }
+  }
+}

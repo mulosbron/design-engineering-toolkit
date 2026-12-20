@@ -1,0 +1,325 @@
+{
+  "source": "theme-factory (Anthropic skills, see README credits)",
+  "themes": [
+    {
+      "id": "arctic-frost",
+      "name": "Arctic Frost",
+      "description": "A cool and crisp winter-inspired theme that conveys clarity, precision, and professionalism.",
+      "colors": [
+        {
+          "name": "Ice Blue",
+          "hex": "#d4e4f7",
+          "role": "Light backgrounds and highlights"
+        },
+        {
+          "name": "Steel Blue",
+          "hex": "#4a6fa5",
+          "role": "Primary accent color"
+        },
+        {
+          "name": "Silver",
+          "hex": "#c0c0c0",
+          "role": "Metallic accent elements"
+        },
+        {
+          "name": "Crisp White",
+          "hex": "#fafafa",
+          "role": "Clean backgrounds and text"
+        }
+      ],
+      "typography": {
+        "headings": "DejaVu Sans Bold",
+        "body": "DejaVu Sans"
+      },
+      "best_for": "Healthcare presentations, technology solutions, winter sports, clean tech, pharmaceutical content."
+    },
+    {
+      "id": "botanical-garden",
+      "name": "Botanical Garden",
+      "description": "A fresh and organic theme featuring vibrant garden-inspired colors for lively presentations.",
+      "colors": [
+        {
+          "name": "Fern Green",
+          "hex": "#4a7c59",
+          "role": "Rich natural green"
+        },
+        {
+          "name": "Marigold",
+          "hex": "#f9a620",
+          "role": "Bright floral accent"
+        },
+        {
+          "name": "Terracotta",
+          "hex": "#b7472a",
+          "role": "Earthy warm tone"
+        },
+        {
+          "name": "Cream",
+          "hex": "#f5f3ed",
+          "role": "Soft neutral backgrounds"
+        }
+      ],
+      "typography": {
+        "headings": "DejaVu Serif Bold",
+        "body": "DejaVu Sans"
+      },
+      "best_for": "Garden centers, food presentations, farm-to-table content, botanical brands, natural products."
+    },
+    {
+      "id": "desert-rose",
+      "name": "Desert Rose",
+      "description": "A soft and sophisticated theme with dusty, muted tones perfect for elegant presentations.",
+      "colors": [
+        {
+          "name": "Dusty Rose",
+          "hex": "#d4a5a5",
+          "role": "Soft primary color"
+        },
+        {
+          "name": "Clay",
+          "hex": "#b87d6d",
+          "role": "Earthy accent"
+        },
+        {
+          "name": "Sand",
+          "hex": "#e8d5c4",
+          "role": "Warm neutral backgrounds"
+        },
+        {
+          "name": "Deep Burgundy",
+          "hex": "#5d2e46",
+          "role": "Rich dark contrast"
+        }
+      ],
+      "typography": {
+        "headings": "FreeSans Bold",
+        "body": "FreeSans"
+      },
+      "best_for": "Fashion presentations, beauty brands, wedding planning, interior design, boutique businesses."
+    },
+    {
+      "id": "forest-canopy",
+      "name": "Forest Canopy",
+      "description": "A natural and grounded theme featuring earth tones inspired by dense forest environments.",
+      "colors": [
+        {
+          "name": "Forest Green",
+          "hex": "#2d4a2b",
+          "role": "Primary dark green"
+        },
+        {
+          "name": "Sage",
+          "hex": "#7d8471",
+          "role": "Muted green accent"
+        },
+        {
+          "name": "Olive",
+          "hex": "#a4ac86",
+          "role": "Light accent color"
+        },
+        {
+          "name": "Ivory",
+          "hex": "#faf9f6",
+          "role": "Backgrounds and text"
+        }
+      ],
+      "typography": {
+        "headings": "FreeSerif Bold",
+        "body": "FreeSans"
+      },
+      "best_for": "Environmental presentations, sustainability reports, outdoor brands, wellness content, organic products."
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden Hour",
+      "description": "A rich and warm autumnal palette that creates an inviting and sophisticated atmosphere.",
+      "colors": [
+        {
+          "name": "Mustard Yellow",
+          "hex": "#f4a900",
+          "role": "Bold primary accent"
+        },
+        {
+          "name": "Terracotta",
+          "hex": "#c1666b",
+          "role": "Warm secondary color"
+        },
+        {
+          "name": "Warm Beige",
+          "hex": "#d4b896",
+          "role": "Neutral backgrounds"
+        },
+        {
+          "name": "Chocolate Brown",
+          "hex": "#4a403a",
+          "role": "Dark text and anchors"
+        }
+      ],
+      "typography": {
+        "headings": "FreeSans Bold",
+        "body": "FreeSans"
+      },
+      "best_for": "Restaurant presentations, hospitality brands, fall campaigns, cozy lifestyle content, artisan products."
+    },
+    {
+      "id": "midnight-galaxy",
+      "name": "Midnight Galaxy",
+      "description": "A dramatic and cosmic theme with deep purples and mystical tones for impactful presentations.",
+      "colors": [
+        {
+          "name": "Deep Purple",
+          "hex": "#2b1e3e",
+          "role": "Rich dark base"
+        },
+        {
+          "name": "Cosmic Blue",
+          "hex": "#4a4e8f",
+          "role": "Mystical mid-tone"
+        },
+        {
+          "name": "Lavender",
+          "hex": "#a490c2",
+          "role": "Soft accent color"
+        },
+        {
+          "name": "Silver",
+          "hex": "#e6e6fa",
+          "role": "Light highlights and text"
+        }
+      ],
+      "typography": {
+        "headings": "FreeSans Bold",
+        "body": "FreeSans"
+      },
+      "best_for": "Entertainment industry, gaming presentations, nightlife venues, luxury brands, creative agencies."
+    },
+    {
+      "id": "modern-minimalist",
+      "name": "Modern Minimalist",
+      "description": "A clean and contemporary theme with a sophisticated grayscale palette for maximum versatility.",
+      "colors": [
+        {
+          "name": "Charcoal",
+          "hex": "#36454f",
+          "role": "Primary dark color"
+        },
+        {
+          "name": "Slate Gray",
+          "hex": "#708090",
+          "role": "Medium gray for accents"
+        },
+        {
+          "name": "Light Gray",
+          "hex": "#d3d3d3",
+          "role": "Backgrounds and dividers"
+        },
+        {
+          "name": "White",
+          "hex": "#ffffff",
+          "role": "Text and clean backgrounds"
+        }
+      ],
+      "typography": {
+        "headings": "DejaVu Sans Bold",
+        "body": "DejaVu Sans"
+      },
+      "best_for": "Tech presentations, architecture portfolios, design showcases, modern business proposals, data visualization."
+    },
+    {
+      "id": "ocean-depths",
+      "name": "Ocean Depths",
+      "description": "A professional and calming maritime theme that evokes the serenity of deep ocean waters.",
+      "colors": [
+        {
+          "name": "Deep Navy",
+          "hex": "#1a2332",
+          "role": "Primary background color"
+        },
+        {
+          "name": "Teal",
+          "hex": "#2d8b8b",
+          "role": "Accent color for highlights and emphasis"
+        },
+        {
+          "name": "Seafoam",
+          "hex": "#a8dadc",
+          "role": "Secondary accent for lighter elements"
+        },
+        {
+          "name": "Cream",
+          "hex": "#f1faee",
+          "role": "Text and light backgrounds"
+        }
+      ],
+      "typography": {
+        "headings": "DejaVu Sans Bold",
+        "body": "DejaVu Sans"
+      },
+      "best_for": "Corporate presentations, financial reports, professional consulting decks, trust-building content."
+    },
+    {
+      "id": "sunset-boulevard",
+      "name": "Sunset Boulevard",
+      "description": "A warm and vibrant theme inspired by golden hour sunsets, perfect for energetic and creative presentations.",
+      "colors": [
+        {
+          "name": "Burnt Orange",
+          "hex": "#e76f51",
+          "role": "Primary accent color"
+        },
+        {
+          "name": "Coral",
+          "hex": "#f4a261",
+          "role": "Secondary warm accent"
+        },
+        {
+          "name": "Warm Sand",
+          "hex": "#e9c46a",
+          "role": "Highlighting and backgrounds"
+        },
+        {
+          "name": "Deep Purple",
+          "hex": "#264653",
+          "role": "Dark contrast and text"
+        }
+      ],
+      "typography": {
+        "headings": "DejaVu Serif Bold",
+        "body": "DejaVu Sans"
+      },
+      "best_for": "Creative pitches, marketing presentations, lifestyle brands, event promotions, inspirational content."
+    },
+    {
+      "id": "tech-innovation",
+      "name": "Tech Innovation",
+      "description": "A bold and modern theme with high-contrast colors perfect for cutting-edge technology presentations.",
+      "colors": [
+        {
+          "name": "Electric Blue",
+          "hex": "#0066ff",
+          "role": "Vibrant primary accent"
+        },
+        {
+          "name": "Neon Cyan",
+          "hex": "#00ffff",
+          "role": "Bright highlight color"
+        },
+        {
+          "name": "Dark Gray",
+          "hex": "#1e1e1e",
+          "role": "Deep backgrounds"
+        },
+        {
+          "name": "White",
+          "hex": "#ffffff",
+          "role": "Clean text and contrast"
+        }
+      ],
+      "typography": {
+        "headings": "DejaVu Sans Bold",
+        "body": "DejaVu Sans"
+      },
+      "best_for": "Tech startups, software launches, innovation showcases, AI/ML presentations, digital transformation content."
+    }
+  ]
+}
