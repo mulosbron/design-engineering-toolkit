@@ -89,6 +89,7 @@ Use this toolkit to design and build interfaces and visuals that are deliberate,
 - [Design Workflow and Boundaries](references/design-workflow-and-boundaries.md)
 - [Aesthetic Directions](references/aesthetic-directions.md)
 - [Color, Typography and Iconography](references/color-typography-and-iconography.md)
+- [Text Measurement and Layout](references/text-measurement-and-layout.md)
 - [Brand Perception and Emotional Design](references/brand-and-emotional-design.md)
 - [UX Architecture and Heuristics](references/ux-architecture-and-heuristics.md)
 - [UI States, Copy and Feedback](references/ui-states-copy-and-feedback.md)

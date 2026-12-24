@@ -44,6 +44,28 @@ State three dials (1-10) up front and keep them consistent across screens:
 | **Dark product dashboard** | Admin panels, analytics | Neutral layered backgrounds (`bg1/bg2/bg3`), one brand accent, subtle borders, status colors only for status | Clear sans: page title 2xl/600, section lg/600, body sm | Framer Motion page and list transitions | Pure `#000`, neon everywhere |
 | **Cinematic marketing (AIDA)** | Launches, award-style landing pages | High contrast, large media, huge section spacing (`py-32 md:py-48`) | Wide hero headings in 2-3 lines, never six-line wraps | Pinned sections, scrubbed reveals, horizontal scroll | Empty bento cells, cheap meta labels, motion on a restrained brief |
 
+### Style vocabulary
+
+Names clients use for a surface treatment. A style is not a direction yet: combine it with a stance, palette and type choice from the table above.
+
+| Style | Recognized by | Works for | Main risk |
+|---|---|---|---|
+| **Flat** | Solid color, no depth | Icons, simple apps, broad device support | Controls that do not look clickable |
+| **Material** | Layers, elevation, tonal color roles | Android and cross-platform apps | Looks like everyone's default |
+| **Skeuomorphism** | Imitated materials and objects | Audio tools, games, instruments | Heavy assets, dated look |
+| **Glassmorphism** | Translucent blurred panels over color | Overlays, media controls | Contrast changes with the background; blur costs performance |
+| **Aurora / mesh gradient** | Soft moving color fields | Hero backgrounds, AI products | Banding, cliché, text over shifting color |
+| **Neumorphism** | Element in the background color with a light and a dark shadow | A few decorative or tactile controls | Fails non-text contrast; states hard to tell apart. Add a border, icon or label |
+| **Claymorphism** | Rounded, inflated shapes with inner shadows | Children, casual apps, playful onboarding | Childish in serious products |
+| **Neo-brutalism** | Thick outlines, hard offset shadows, raw color | Creative tools, events, indie brands | Tiring in long sessions |
+| **Bento** | Grid of cards in different sizes | Feature overviews, dashboards | Boxes without hierarchy, wrong reading order on mobile |
+| **Memphis** | Clashing shapes and patterns | Campaigns, posters | Competes with the content |
+| **Biophilic / organic** | Natural colors, curves, textures | Wellness, food, sustainability | Green cliché, unsupported eco claims |
+| **Iridescent / holographic** | Shifting metallic color | Fashion, music, launches | Contrast, overuse |
+| **Spatial** | Depth, glass panels, gaze-sized targets | Headset platforms | Copied to flat screens without a reason |
+
+Combine at most two: one for surfaces and one for layout, for example quiet organic minimalism with a bento feature section. Check contrast in every state against the lightest and darkest background it can sit on.
+
 For palette and type presets see [color-typography-and-iconography.md](color-typography-and-iconography.md) and `tools/themes.json`; for searchable style data run `python scripts/design_data_search.py "<product> <mood>" --domain style`.
 
 ## Anti-slop checklist

@@ -5,6 +5,7 @@ references:
   - references/design-systems-and-tokens.md
   - references/component-libraries.md
   - references/design-tool-integrations.md
+  - references/text-measurement-and-layout.md
 scripts:
   - scripts/design_audit.py
   - scripts/design_data_search.py

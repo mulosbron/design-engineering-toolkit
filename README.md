@@ -54,7 +54,7 @@ This is the Claude Code skills folder. For another agent that reads `SKILL.md`, 
 
 | Topic | Guides |
 |---|---|
-| Design foundations | [design-workflow-and-boundaries](references/design-workflow-and-boundaries.md), [aesthetic-directions](references/aesthetic-directions.md), [color-typography-and-iconography](references/color-typography-and-iconography.md), [brand-and-emotional-design](references/brand-and-emotional-design.md) |
+| Design foundations | [design-workflow-and-boundaries](references/design-workflow-and-boundaries.md), [aesthetic-directions](references/aesthetic-directions.md), [color-typography-and-iconography](references/color-typography-and-iconography.md), [text-measurement-and-layout](references/text-measurement-and-layout.md), [brand-and-emotional-design](references/brand-and-emotional-design.md) |
 | UX | [ux-architecture-and-heuristics](references/ux-architecture-and-heuristics.md), [ui-states-copy-and-feedback](references/ui-states-copy-and-feedback.md), [behavioral-ux-and-onboarding](references/behavioral-ux-and-onboarding.md), [page-archetypes](references/page-archetypes.md) |
 | Systems and quality | [design-systems-and-tokens](references/design-systems-and-tokens.md), [component-libraries](references/component-libraries.md), [design-tool-integrations](references/design-tool-integrations.md), [accessibility-and-visual-qa](references/accessibility-and-visual-qa.md) |
 | Mobile and Apple | [mobile-and-native-ui](references/mobile-and-native-ui.md), [apple-hig-foundations-and-patterns](references/apple-hig-foundations-and-patterns.md), [apple-hig-components](references/apple-hig-components.md) |
